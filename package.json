@@ -1,0 +1,26 @@
+{
+    "name": "qa-transicao-estado",
+    "version": "1.0.0",
+    "description": "Demonstração de State Transition Testing com 25 testes",
+    "scripts": {
+        "test": "jest",
+        "test:watch": "jest --watch",
+        "test:coverage": "jest --coverage"
+    },
+    "keywords": [
+        "qa",
+        "testing",
+        "state-transition",
+        "state-machine",
+        "black-box-testing",
+        "portfolio"
+    ],
+    "author": "Felipe Silva <felipedcl@icloud.com>",
+    "license": "MIT",
+    "devDependencies": {
+        "@types/jest": "^29.5.0",
+        "jest": "^29.0.0",
+        "ts-jest": "^29.0.0",
+        "typescript": "^5.0.0"
+    }
+}
